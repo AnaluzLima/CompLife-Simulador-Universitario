@@ -1,0 +1,5279 @@
+{
+  "teste 1": {
+    "slot": "teste 1",
+    "jogador": {
+      "nome": "aaa",
+      "tempo": 200,
+      "semestre": 1,
+      "dinheiro": 100,
+      "cansado": false,
+      "fazendoProva": false,
+      "energia": {
+        "nome": "Energia",
+        "valor": 100
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 100
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 99
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 0
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 0
+      },
+      "localizacao": {
+        "nome": "Ponto de Ônibus"
+      },
+      "historico": {
+        "cargaHorariaTotal": 0,
+        "cargaHorariaSemestre": 0,
+        "cursando": [
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "aprovadas": [],
+        "pendentes": [
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "semestreGreve": false,
+        "somaNotasGeral": 0.0,
+        "totalDisciplinasCursadas": 0,
+        "score": 0.0
+      },
+      "celular": {
+        "contatos": [],
+        "historicoAtividades": [],
+        "nivelAmizade": {}
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão"
+        ],
+        "acessoriosEquipados": [
+          "padrão"
+        ]
+      },
+      "spawnF6": false
+    },
+    "finalizado": false
+  },
+  "teste 2": {
+    "slot": "teste 2",
+    "jogador": {
+      "nome": "a",
+      "tempo": 190,
+      "semestre": 6,
+      "dinheiro": 468,
+      "cansado": false,
+      "fazendoProva": true,
+      "energia": {
+        "nome": "Energia",
+        "valor": 100
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 100
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 100
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 100
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 0
+      },
+      "localizacao": {
+        "nome": "Portão Lateral"
+      },
+      "historico": {
+        "cargaHorariaTotal": 2145,
+        "cargaHorariaSemestre": 585,
+        "cursando": [
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "aprovadas": [
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 9.0,
+            "desempenho": 90,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 10.0,
+            "desempenho": 90,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 10.0,
+            "desempenho": 90,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 40,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": true,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 90,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "pendentes": [
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "semestreGreve": false,
+        "somaNotasGeral": 303.0,
+        "totalDisciplinasCursadas": 45,
+        "score": 6.733333333333333
+      },
+      "celular": {
+        "contatos": [
+          "Wild",
+          "Maike"
+        ],
+        "historicoAtividades": [
+          {
+            "texto": "Assistir Aula: Produção de Textos Técnicos e Acadêmicos"
+          },
+          {
+            "texto": "Assistir Aula: Produção de Textos Técnicos e Acadêmicos"
+          },
+          {
+            "texto": "Assistir Aula: Produção de Textos Técnicos e Acadêmicos"
+          },
+          {
+            "texto": "Descansar em casa"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Humanística"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Humanística"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Humanística"
+          },
+          {
+            "texto": "Comprar Comida"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Engenharia de Computação"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Engenharia de Computação"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Engenharia de Computação"
+          },
+          {
+            "texto": "Descansar em casa"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Comprar oculos"
+          },
+          {
+            "texto": "Assistir Aula: MI Projeto de Circuitos Digitais"
+          },
+          {
+            "texto": "Estudar"
+          },
+          {
+            "texto": "Assistir Aula: MI Projeto de Circuitos Digitais"
+          },
+          {
+            "texto": "Assistir Aula: MI Projeto de Circuitos Digitais"
+          },
+          {
+            "texto": "Estudar"
+          },
+          {
+            "texto": "Sair para se divertir"
+          }
+        ],
+        "nivelAmizade": {
+          "Golias": 0,
+          "Wild": 3,
+          "Maike": 7,
+          "Scooby": 3,
+          "Rajadinho": 0
+        }
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão",
+          "oculos"
+        ],
+        "acessoriosEquipados": [
+          "padrão",
+          "oculos"
+        ]
+      },
+      "spawnF6": true
+    },
+    "finalizado": false
+  },
+  "Teste 3": {
+    "slot": "Teste 3",
+    "jogador": {
+      "nome": "a",
+      "tempo": 200,
+      "semestre": 9,
+      "dinheiro": 900,
+      "cansado": false,
+      "fazendoProva": true,
+      "energia": {
+        "nome": "Energia",
+        "valor": 100
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 100
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 100
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 60
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 0
+      },
+      "localizacao": {
+        "nome": "Ponto de Ônibus"
+      },
+      "historico": {
+        "cargaHorariaTotal": 1590,
+        "cargaHorariaSemestre": 0,
+        "cursando": [],
+        "aprovadas": [
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 9.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 9.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 10.0,
+            "desempenho": 60,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 8.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 8.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 9.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 9.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estágio",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "pendentes": [],
+        "semestreGreve": false,
+        "somaNotasGeral": 234.0,
+        "totalDisciplinasCursadas": 33,
+        "score": 7.090909090909091
+      },
+      "celular": {
+        "contatos": [],
+        "historicoAtividades": [
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Conversar com Maeli"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Complementar"
+          }
+        ],
+        "nivelAmizade": {
+          "Rajadinho": 0,
+          "Scooby": 1,
+          "Ana Lúcia": 3
+        }
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão"
+        ],
+        "acessoriosEquipados": [
+          "padrão"
+        ]
+      },
+      "spawnF6": false
+    },
+    "finalizado": true
+  },
+  "Teste 4": {
+    "slot": "Teste 4",
+    "jogador": {
+      "nome": "luz",
+      "tempo": 200,
+      "semestre": 1,
+      "dinheiro": 100,
+      "cansado": false,
+      "fazendoProva": false,
+      "energia": {
+        "nome": "Energia",
+        "valor": 100
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 100
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 100
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 0
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 0
+      },
+      "localizacao": {
+        "nome": "Ponto de Ônibus"
+      },
+      "historico": {
+        "cargaHorariaTotal": 0,
+        "cargaHorariaSemestre": 0,
+        "cursando": [
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "aprovadas": [],
+        "pendentes": [
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "semestreGreve": false,
+        "somaNotasGeral": 0.0,
+        "totalDisciplinasCursadas": 0,
+        "score": 0.0
+      },
+      "celular": {
+        "contatos": [],
+        "historicoAtividades": [],
+        "nivelAmizade": {}
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão"
+        ],
+        "acessoriosEquipados": [
+          "padrão"
+        ]
+      },
+      "spawnF6": false
+    },
+    "finalizado": false
+  },
+  "Teste 5 (final?)": {
+    "slot": "Teste 5 (final?)",
+    "jogador": {
+      "nome": "luz",
+      "tempo": 200,
+      "semestre": 3,
+      "dinheiro": 300,
+      "cansado": false,
+      "fazendoProva": true,
+      "energia": {
+        "nome": "Energia",
+        "valor": 100
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 100
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 100
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 35
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 4
+      },
+      "localizacao": {
+        "nome": "Portão Lateral"
+      },
+      "historico": {
+        "cargaHorariaTotal": 525,
+        "cargaHorariaSemestre": 450,
+        "cursando": [
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "aprovadas": [
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 10.0,
+            "desempenho": 30,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 9.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "pendentes": [
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "semestreGreve": false,
+        "somaNotasGeral": 105.0,
+        "totalDisciplinasCursadas": 15,
+        "score": 7.0
+      },
+      "celular": {
+        "contatos": [
+          "Maike",
+          "Wild"
+        ],
+        "historicoAtividades": [
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          }
+        ],
+        "nivelAmizade": {
+          "Maike": 3,
+          "Wild": 3
+        }
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão"
+        ],
+        "acessoriosEquipados": [
+          "padrão"
+        ]
+      },
+      "spawnF6": true
+    },
+    "finalizado": false
+  },
+  "Teste 6 (final?²)": {
+    "slot": "Teste 6 (final?²)",
+    "jogador": {
+      "nome": "Analuz",
+      "tempo": 200,
+      "semestre": 6,
+      "dinheiro": 600,
+      "cansado": false,
+      "fazendoProva": true,
+      "energia": {
+        "nome": "Energia",
+        "valor": 100
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 100
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 100
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 95
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 53
+      },
+      "localizacao": {
+        "nome": "LEDS"
+      },
+      "historico": {
+        "cargaHorariaTotal": 825,
+        "cargaHorariaSemestre": 0,
+        "cursando": [],
+        "aprovadas": [
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 10.0,
+            "desempenho": 90,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 100,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 60,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "pendentes": [
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "semestreGreve": false,
+        "somaNotasGeral": 170.0,
+        "totalDisciplinasCursadas": 26,
+        "score": 6.538461538461538
+      },
+      "celular": {
+        "contatos": [
+          "Maike"
+        ],
+        "historicoAtividades": [
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Estudar"
+          },
+          {
+            "texto": "Assistir Aula: MI Projeto de Circuitos Digitais"
+          }
+        ],
+        "nivelAmizade": {
+          "Maike": 5
+        }
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão"
+        ],
+        "acessoriosEquipados": [
+          "padrão"
+        ]
+      },
+      "spawnF6": false
+    },
+    "finalizado": false
+  },
+  "Teste 7 (final?³)": {
+    "slot": "Teste 7 (final?³)",
+    "jogador": {
+      "nome": "Analuz Lima",
+      "tempo": 173,
+      "semestre": 1,
+      "dinheiro": 88,
+      "cansado": false,
+      "fazendoProva": false,
+      "energia": {
+        "nome": "Energia",
+        "valor": 95
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 35
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 100
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 0
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 0
+      },
+      "localizacao": {
+        "nome": "Módulo 3"
+      },
+      "historico": {
+        "cargaHorariaTotal": 0,
+        "cargaHorariaSemestre": 0,
+        "cursando": [
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "aprovadas": [],
+        "pendentes": [
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "semestreGreve": false,
+        "somaNotasGeral": 0.0,
+        "totalDisciplinasCursadas": 0,
+        "score": 0.0
+      },
+      "celular": {
+        "contatos": [],
+        "historicoAtividades": [
+          {
+            "texto": "Descansar em casa"
+          },
+          {
+            "texto": "Ir ao Médico"
+          },
+          {
+            "texto": "Comprar Comida"
+          }
+        ],
+        "nivelAmizade": {
+          "Scooby": 2,
+          "Rajadinho": 0
+        }
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão"
+        ],
+        "acessoriosEquipados": [
+          "padrão"
+        ]
+      },
+      "spawnF6": false
+    },
+    "finalizado": false
+  },
+  "Teste 8 (final^4?)": {
+    "slot": "Teste 8 (final^4?)",
+    "jogador": {
+      "nome": "Analuz Lima",
+      "tempo": 200,
+      "semestre": 11,
+      "dinheiro": 300,
+      "cansado": false,
+      "fazendoProva": true,
+      "energia": {
+        "nome": "Energia",
+        "valor": 100
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 100
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 100
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 0
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 0
+      },
+      "localizacao": {
+        "nome": "Ponto de Ônibus"
+      },
+      "historico": {
+        "cargaHorariaTotal": 450,
+        "cargaHorariaSemestre": 0,
+        "cursando": [],
+        "aprovadas": [
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "pendentes": [],
+        "semestreGreve": false,
+        "somaNotasGeral": 77.0,
+        "totalDisciplinasCursadas": 8,
+        "score": 9.625
+      },
+      "celular": {
+        "contatos": [],
+        "historicoAtividades": [],
+        "nivelAmizade": {}
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão"
+        ],
+        "acessoriosEquipados": [
+          "padrão"
+        ]
+      },
+      "spawnF6": false
+    },
+    "finalizado": true
+  },
+  "FIM": {
+    "slot": "FIM",
+    "jogador": {
+      "nome": "Analuz Lima",
+      "tempo": 114,
+      "semestre": 4,
+      "dinheiro": 7,
+      "cansado": false,
+      "fazendoProva": true,
+      "energia": {
+        "nome": "Energia",
+        "valor": 50
+      },
+      "saude": {
+        "nome": "Saúde",
+        "valor": 70
+      },
+      "motivacao": {
+        "nome": "Motivação",
+        "valor": 95
+      },
+      "conhecimento": {
+        "nome": "Conhecimento",
+        "valor": 100
+      },
+      "desempenhoAcademico": {
+        "nome": "Desempenho Acadêmico",
+        "valor": 0
+      },
+      "localizacao": {
+        "nome": "Módulo 5"
+      },
+      "historico": {
+        "cargaHorariaTotal": 705,
+        "cargaHorariaSemestre": 570,
+        "cursando": [
+          {
+            "nome": "Introdução à Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estrutura de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral II E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Arquitetura de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Sistemas Digitais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Probabilidade e Estatística I-E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Ética em Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "aprovadas": [
+          {
+            "nome": "Introdução ao Cálculo",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": true,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Introdução à Eletrônica",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Produção de Textos Técnicos e Acadêmicos",
+            "nota": 7.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": true,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Humanística",
+            "nota": 7.0,
+            "desempenho": 60,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Algoritmos",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação I",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Cálculo Diferencial e Integral I E",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Tópicos de Formação Complementar",
+            "nota": 10.0,
+            "desempenho": 90,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projeto de Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Digitais",
+            "nota": 10.0,
+            "desempenho": 100,
+            "cargaHoraria": 30,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Química Geral e de Materiais",
+            "nota": 8.0,
+            "desempenho": 0,
+            "cargaHoraria": 45,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Vetorial e Geometria Analítica",
+            "nota": 10.0,
+            "desempenho": 60,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Álgebra Linear I E",
+            "nota": 9.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": true,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          }
+        ],
+        "pendentes": [
+          {
+            "nome": "Estruturas Discretas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Programação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Algoritmos e Programação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Equações Diferenciais I E",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sistemas Operacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Física III",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Redes de Computadores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Concorrência e Conectividade",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Banco de Dados",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Empreendedorismo I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 60
+          },
+          {
+            "nome": "Engenharia de Software",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Métodos Computacionais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Circuitos Elétricos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Sinais e Sistemas",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Projetos de Circuitos Eletrônicos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Eletrônica Geral",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "MI Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Metodologia da Pesquisa e Desenvolvimento em Engenharia de Computação",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 70
+          },
+          {
+            "nome": "Eletrônica para Processamento Digital de Sinais",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 30,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Linguagens Formais e Compiladores",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Análise e Projeto de Algoritmos",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso I",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Estágio",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 255,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 40
+          },
+          {
+            "nome": "Trabalho de Conclusão de Curso II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 60,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 0
+          },
+          {
+            "nome": "Extensão em Computação II",
+            "nota": 0.0,
+            "desempenho": 0,
+            "cargaHoraria": 90,
+            "provaFeita": false,
+            "milagreAcademico": false,
+            "provaSurpresaAtiva": false,
+            "preRequisitoTempo": 20
+          }
+        ],
+        "semestreGreve": false,
+        "somaNotasGeral": 130.0,
+        "totalDisciplinasCursadas": 29,
+        "score": 4.482758620689655
+      },
+      "celular": {
+        "contatos": [
+          "Hellen",
+          "Maike",
+          "Wild",
+          "Julia",
+          "Ana Julia",
+          "Nícolas Ca.",
+          "Ana Lúcia",
+          "Daniel",
+          "Gabriel"
+        ],
+        "historicoAtividades": [
+          {
+            "texto": "Assistir Aula: Produção de Textos Técnicos e Acadêmicos"
+          },
+          {
+            "texto": "Assistir Aula: Produção de Textos Técnicos e Acadêmicos"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Eletrônica"
+          },
+          {
+            "texto": "Assistir Aula: Introdução ao Cálculo"
+          },
+          {
+            "texto": "Descansar em casa"
+          },
+          {
+            "texto": "Assistir Aula: Introdução ao Cálculo"
+          },
+          {
+            "texto": "Assistir Aula: Introdução ao Cálculo"
+          },
+          {
+            "texto": "Estudar"
+          },
+          {
+            "texto": "Sair para se divertir"
+          },
+          {
+            "texto": "Comprar Comida"
+          },
+          {
+            "texto": "Estudar"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Complementar"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Complementar"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Complementar"
+          },
+          {
+            "texto": "Assistir Aula: Circuitos Digitais"
+          },
+          {
+            "texto": "Descansar em casa"
+          },
+          {
+            "texto": "Assistir Aula: Circuitos Digitais"
+          },
+          {
+            "texto": "Assistir Aula: Circuitos Digitais"
+          },
+          {
+            "texto": "Assistir Aula: Circuitos Digitais"
+          },
+          {
+            "texto": "Assistir Aula: Álgebra Vetorial e Geometria Analítica"
+          },
+          {
+            "texto": "Descansar em casa"
+          },
+          {
+            "texto": "Assistir Aula: Álgebra Vetorial e Geometria Analítica"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Humanística"
+          },
+          {
+            "texto": "Assistir Aula: Tópicos de Formação Humanística"
+          },
+          {
+            "texto": "Comprar oculos"
+          },
+          {
+            "texto": "Assistir Aula: Introdução à Engenharia de Computação"
+          },
+          {
+            "texto": "Comprar camisaEcomp"
+          },
+          {
+            "texto": "Comprar luva"
+          },
+          {
+            "texto": "Comprar folhas"
+          },
+          {
+            "texto": "Comprar flor"
+          },
+          {
+            "texto": "Comprar blushed"
+          },
+          {
+            "texto": "Comer"
+          },
+          {
+            "texto": "Comer"
+          },
+          {
+            "texto": "Comer"
+          },
+          {
+            "texto": "Comprar Comida"
+          },
+          {
+            "texto": "Comprar Comida"
+          },
+          {
+            "texto": "Comprar Comida"
+          },
+          {
+            "texto": "Comprar Comida"
+          },
+          {
+            "texto": "Comprar Comida"
+          },
+          {
+            "texto": "Pedir ajuda à Maeli"
+          },
+          {
+            "texto": "Relaxar na Praça"
+          },
+          {
+            "texto": "Jogar"
+          }
+        ],
+        "nivelAmizade": {
+          "Hellen": 7,
+          "Scooby": 1,
+          "Maike": 3,
+          "Wild": 5,
+          "Rajadinho": 0,
+          "Julia": 4,
+          "Bruna": 3,
+          "Ana Julia": 3,
+          "Golias": 0,
+          "Mazé": 0,
+          "Nícolas Ca.": 3,
+          "Ana Lúcia": 3,
+          "Daniel": 3,
+          "Gabriel": 3,
+          "Bianca": 0
+        }
+      },
+      "skin": {
+        "skinBase": "padrão",
+        "acessoriosDesbloqueados": [
+          "padrão",
+          "oculos",
+          "camisaEcomp",
+          "luva",
+          "folhas",
+          "flor",
+          "blushed"
+        ],
+        "acessoriosEquipados": [
+          "padrão",
+          "oculos",
+          "luva",
+          "folhas",
+          "flor",
+          "blushed"
+        ]
+      },
+      "spawnF6": true
+    },
+    "finalizado": false
+  }
+}

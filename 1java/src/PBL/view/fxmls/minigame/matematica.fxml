@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="PBL.view.minigame.MinigameMatematicaView">
+    <ImageView fitHeight="720.0" fitWidth="1280.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@../../../../resources/minigames/matematica.png"/>
+    </ImageView>
+    <Pane layoutX="405.0" prefHeight="720.0" prefWidth="469.0" stylesheets="@../../../../resources/estilo.css">
+        <Label id="timer" fx:id="timer" alignment="CENTER" layoutX="157.0" layoutY="25.0" prefHeight="0.0"
+               prefWidth="156.0" text="Tempo: 20s" textAlignment="CENTER" textFill="#c30f0f" wrapText="true">
+            <font>
+                <Font name="Press Start 2P" size="15.0"/>
+            </font>
+        </Label>
+        <Label alignment="CENTER" layoutX="109.0" layoutY="147.0" prefHeight="31.0" prefWidth="252.0"
+               text="RESPONDA">
+            <font>
+                <Font name="Press Start 2P" size="28.0"/>
+            </font>
+        </Label>
+        <Button id="finalizar" fx:id="finalizar" layoutX="167.0" layoutY="683.0" mnemonicParsing="false"
+                onAction="#clicarFinalizar" prefHeight="27.0" prefWidth="135.0" style="-fx-background-color: green;"
+                styleClass="botao-matricula" text="Entregar" textFill="WHITE" wrapText="true">
+            <font>
+                <Font name="Press Start 2P" size="13.0"/>
+            </font>
+        </Button>
+        <Label id="enunciado" fx:id="enunciado" alignment="CENTER" contentDisplay="CENTER" layoutX="68.0"
+               layoutY="194.0" prefHeight="125.0" prefWidth="334.0" text="enunciado" textAlignment="CENTER"
+               wrapText="true">
+            <font>
+                <Font name="Press Start 2P" size="14.0"/>
+            </font>
+        </Label>
+        <TextArea id="resposta" fx:id="resposta" layoutX="86.0" layoutY="348.0" prefHeight="31.0" prefWidth="296.0"
+                  promptText="resposta"
+                  style="-fx-font-size: 12; -fx-text-alignment: center; -fx-font: Press Start 2P;"
+                  styleClass="caixaArea-texto-custom" wrapText="true">
+            <font>
+                <Font name="Press Start 2P" size="11.0"/>
+            </font>
+        </TextArea>
+        <Line endX="387.0" endY="458.0" layoutX="-6.0" layoutY="-81.0" startX="92.0" startY="457.9999694824219"
+              strokeWidth="3.0"/>
+    </Pane>
+</AnchorPane>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@../../../../resources/estilo.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="PBL.view.jogo.JogoView">
+    <children>
+        <StackPane prefHeight="720.0" prefWidth="1280.0">
+            <children>
+
+                <fx:include fx:id="cenario" source="Cenario.fxml" />
+
+                <fx:include fx:id="hud" source="HUD.fxml" />
+
+                <AnchorPane pickOnBounds="false" prefHeight="720.0" prefWidth="1280.0">
+                    <children>
+                        <fx:include fx:id="celular" source="Celular.fxml" layoutX="1020.0" layoutY="213.0" />
+                    </children>
+                </AnchorPane>
+
+                <fx:include fx:id="dialogoNPC" source="DialogoNPC.fxml" />
+
+                <fx:include source="../transicoes/TransicoesJogo.fxml" fx:id="transicao" />
+
+                <fx:include fx:id="popups" source="PopUps.fxml" />
+
+            </children>
+        </StackPane>
+    </children>
+</AnchorPane>

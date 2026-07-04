@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@../../../../resources/estilo.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="PBL.view.minigame.MinigameHardwareView">
+    <ImageView fitHeight="720.0" fitWidth="1280.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@../../../../resources/minigames/hardware.png" />
+    </ImageView>
+    <Pane id="positivo" fx:id="positivo" layoutX="208.0" layoutY="135.0" opacity="0.0" prefHeight="32.0" prefWidth="861.0">
+        <HBox alignment="CENTER_LEFT" layoutX="3.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="184.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="364.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="544.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="724.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+    </Pane>
+    <Pane id="negativo" fx:id="negativo" layoutX="208.0" layoutY="555.0" opacity="0.0" prefHeight="32.0" prefWidth="861.0">
+        <HBox alignment="CENTER_LEFT" layoutX="3.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="184.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="364.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="544.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT" layoutX="724.0" layoutY="-1.0" prefHeight="34.0" prefWidth="137.0" spacing="12.0">
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="17.0" />
+        </HBox>
+    </Pane>
+    <Pane id="parteSuperior" fx:id="parteSuperior" layoutX="211.0" layoutY="209.0" opacity="0.0" prefHeight="138.0" prefWidth="858.0">
+        <VBox prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="29.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="60.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="90.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox id="correto" layoutX="119.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="151.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="180.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="210.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="240.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="270.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="300.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="330.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="360.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="390.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="420.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="450.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="480.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="510.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="540.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="570.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="600.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="630.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="660.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="690.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="720.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="750.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="780.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="810.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="840.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+    </Pane>
+    <Pane id="parteInferior" fx:id="parteInferior" layoutX="211.0" layoutY="371.0" opacity="0.0" prefHeight="138.0" prefWidth="858.0">
+        <VBox prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="29.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="60.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="90.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="119.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="151.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="180.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox id="correto1" fx:id="correto1" layoutX="210.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="240.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="270.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="300.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="330.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="360.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="390.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="420.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="450.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="480.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="510.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="540.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox fx:id="correto2" layoutX="570.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="600.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="630.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="660.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="690.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="720.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="750.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="780.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="810.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+        <VBox layoutX="840.0" prefHeight="138.0" prefWidth="17.0" spacing="3.0">
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+            <Button mnemonicParsing="false" prefHeight="11.0" prefWidth="18.0" />
+        </VBox>
+    </Pane>
+    <Pane fx:id="paneFios" mouseTransparent="true" prefHeight="720.0" prefWidth="1280.0">
+        <Label fx:id="lblInstrucao" alignment="CENTER" layoutX="190.0" layoutY="26.0" prefWidth="900.0" style="-fx-background-color: #fdf7e4; -fx-padding: 15px; -fx-border-color: #372705; -fx-border-width: 3px;" text="Ligue os pinos" textAlignment="CENTER" textFill="#372705" wrapText="true">
+            <font>
+                <Font name="Press Start 2P" size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="lblTempo" layoutX="1102.0" layoutY="26.0" prefHeight="51.8" prefWidth="166.0" style="-fx-background-color: #e2b781; -fx-padding: 10px; -fx-border-color: #372600; -fx-border-width: 3px;" text="Tempo: 15s" textFill="#8c2a2a">
+            <font>
+                <Font name="Press Start 2P" size="14.0" />
+            </font>
+        </Label>
+
+        <Button layoutX="542.0" layoutY="649.0" mnemonicParsing="false" onAction="#clicarAvaliar" style="-fx-cursor: hand; -fx-text-fill: white; -fx-padding: 10px;" styleClass="botao-matricula" text="AVALIAR CONEXÃO">
+            <font>
+                <Font name="Press Start 2P" size="12.0" />
+            </font>
+        </Button>
+    </Pane>
+    <Pane fx:id="s1" pickOnBounds="false" prefHeight="720.0" prefWidth="1280.0">
+        <ImageView fitHeight="32.0" fitWidth="105.0" layoutX="738.0" layoutY="507.0" pickOnBounds="true" preserveRatio="true" rotate="-90.0" styleClass="sombra">
+            <Image url="@../../../../resources/minigames/resistor.png" />
+        </ImageView>
+        <ImageView fitHeight="96.0" fitWidth="53.0" layoutX="778.0" layoutY="308.0" pickOnBounds="true" preserveRatio="true" styleClass="sombra">
+            <Image url="@../../../../resources/minigames/botao.png" />
+        </ImageView>
+        <ImageView fitHeight="100.0" fitWidth="67.0" layoutX="260.0" layoutY="318.0" pickOnBounds="true" preserveRatio="true" scaleX="-1.0" styleClass="sombra">
+            <Image url="@../../../../resources/minigames/ledVermelho.png" />
+        </ImageView>
+        <Line endX="580.0" endY="571.5" startX="580.0" startY="502.4928894042969" stroke="#8dff80" strokeWidth="7.0" styleClass="sombra" />
+        <ImageView fitHeight="93.0" fitWidth="229.0" layoutX="375.0" layoutY="298.0" pickOnBounds="true" preserveRatio="true" styleClass="sombra">
+            <Image url="@../../../../resources/minigames/CI74HC08.png" />
+        </ImageView>
+        <ImageView fitHeight="96.0" fitWidth="53.0" layoutX="658.0" layoutY="308.0" pickOnBounds="true" preserveRatio="true" styleClass="sombra">
+            <Image url="@../../../../resources/minigames/botao.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="105.0" layoutX="618.0" layoutY="508.0" pickOnBounds="true" preserveRatio="true" rotate="-90.0" styleClass="sombra">
+            <Image url="@../../../../resources/minigames/resistor.png" />
+        </ImageView>
+        <Line endX="659.6000366210938" endY="403.0" layoutX="9.0" layoutY="9.0" startX="390.79998779296875" startY="403.0" stroke="#8dff80" strokeWidth="7.0" styleClass="sombra" />
+        <Line endX="430.79998779296875" endY="442.79998779296875" layoutY="30.0" startX="307.60003662109375" startY="442.79998779296875" stroke="#8dff80" strokeWidth="7.0" styleClass="sombra" />
+        <ImageView fitHeight="32.0" fitWidth="105.0" layoutX="227.0" layoutY="505.0" pickOnBounds="true" preserveRatio="true" rotate="-90.0" styleClass="sombra">
+            <Image url="@../../../../resources/minigames/resistor.png" />
+        </ImageView>
+        <Line endX="690.0" endY="139.60000610351562" layoutX="10.0" layoutY="9.0" startX="690.0" startY="206.8000030517578" stroke="#8dff80" strokeWidth="7.0" styleClass="sombra" />
+        <Line endX="800.0" endY="129.60000610351562" layoutX="21.0" layoutY="19.0" startX="800.0" startY="196.0" stroke="#8dff80" strokeWidth="7.0" styleClass="sombra" />
+        <Line endX="380.0" endY="130.39999389648438" layoutX="20.0" layoutY="18.0" startX="380.0" startY="200.0" stroke="#8dff80" strokeWidth="7.0" styleClass="sombra" />
+    </Pane>
+</AnchorPane>

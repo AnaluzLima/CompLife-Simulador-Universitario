@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<Pane fx:id="painelCelular" stylesheets="@../../../../resources/estilo.css" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="308.0" prefWidth="220.0" visible="false" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="PBL.view.jogo.CelularView">
+    <children>
+        <ImageView fx:id="imgPapelDeParede" visible="false" fitHeight="308.0" fitWidth="235.0" pickOnBounds="true" preserveRatio="true">
+            <image><Image url="@../../../../resources/HUD/celularFundo.png" /></image>
+        </ImageView>
+        <ImageView fx:id="imgPapelDeParedeBranco" fitHeight="308.0" fitWidth="235.0" pickOnBounds="true" preserveRatio="true">
+            <image><Image url="@../../../../resources/HUD/celularFundo_branco.png" /></image>
+        </ImageView>
+        <ImageView fx:id="imgPapelDeParedeVerde" fitHeight="308.0" fitWidth="235.0" pickOnBounds="true" preserveRatio="true" visible="false">
+            <image><Image url="@../../../../resources/HUD/celularFundo_verde.png" /></image>
+        </ImageView>
+        <ImageView fx:id="imgPapelDeParedeAzul" fitHeight="308.0" fitWidth="235.0" pickOnBounds="true" preserveRatio="true" visible="false">
+            <image><Image url="@../../../../resources/HUD/celularFundo_azul.png" /></image>
+        </ImageView>
+        <ImageView fx:id="imgPapelDeParedeRosa" fitHeight="308.0" fitWidth="235.0" pickOnBounds="true" preserveRatio="true" visible="false">
+            <image><Image url="@../../../../resources/HUD/celularFundo_rosa.png" /></image>
+        </ImageView>
+
+        <FlowPane fx:id="gradeAppsCelular" id="apps" layoutX="22.0" layoutY="34.0" prefHeight="241.0" prefWidth="181.0">
+            <children>
+                <VBox id="contatos" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="60.0" prefWidth="60.0">
+                    <children>
+                        <Button id="appContatos" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#abrirAppContatos" prefHeight="40.0" prefWidth="40.0" styleClass="botao-app">
+                            <graphic>
+                                <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                                    <image><Image url="@../../../../resources/HUD/contatos.png" /></image>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Label text="Contato" textFill="WHITE">
+                            <font><Font name="Press Start 2P" size="8.0" /></font>
+                            <VBox.margin><Insets top="5.0" /></VBox.margin>
+                        </Label>
+                    </children>
+                </VBox>
+                <VBox id="tarefas" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="60.0" prefWidth="60.0">
+                    <children>
+                        <Button id="appTarefas" onAction="#abrirAppTarefas" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="botao-app">
+                            <graphic>
+                                <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                                    <image><Image url="@../../../../resources/HUD/tarefas.png" /></image>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Label text="Tarefas" textFill="WHITE">
+                            <font><Font name="Press Start 2P" size="8.0" /></font>
+                            <VBox.margin><Insets top="5.0" /></VBox.margin>
+                        </Label>
+                    </children>
+                </VBox>
+                <VBox id="portal" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="60.0" prefWidth="60.0">
+                    <children>
+                        <Button id="appPortal" onAction="#abrirAppPortal" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="botao-app">
+                            <graphic>
+                                <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                                    <image><Image url="@../../../../resources/HUD/portal.png" /></image>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Label text="Portal" textFill="WHITE">
+                            <font><Font name="Press Start 2P" size="8.0" /></font>
+                            <VBox.margin><Insets top="5.0" /></VBox.margin>
+                        </Label>
+                    </children>
+                </VBox>
+                <VBox id="armario" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="60.0" prefWidth="60.0">
+                    <children>
+                        <Button id="appArmario" onAction="#abrirAppArmario" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="botao-app">
+                            <graphic>
+                                <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                                    <image><Image url="@../../../../resources/HUD/armario.png" /></image>
+                                </ImageView>
+                            </graphic>
+                        </Button>
+                        <Label text="Armário" textFill="WHITE">
+                            <font><Font name="Press Start 2P" size="8.0" /></font>
+                            <VBox.margin><Insets top="5.0" /></VBox.margin>
+                        </Label>
+                    </children>
+                </VBox>
+            </children>
+        </FlowPane>
+
+        <VBox fx:id="telaAppCelular" alignment="TOP_CENTER" layoutX="12.0" layoutY="25.0" prefHeight="250.0" prefWidth="195.0" visible="false">
+            <children>
+                <Label fx:id="labelTituloApp" text="Contatos" textFill="#0a00a7">
+                    <font><Font name="Press Start 2P" size="12.0" /></font>
+                    <VBox.margin><Insets bottom="10.0" /></VBox.margin>
+                </Label>
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="220.0" prefWidth="195.0" style="-fx-background-color: transparent; -fx-background: transparent;" styleClass="scroll-saves">
+                    <content>
+                        <VBox fx:id="conteudoAppCelular" alignment="TOP_CENTER" spacing="8.0">
+                            <padding><Insets left="5.0" right="5.0" top="5.0" /></padding>
+                        </VBox>
+                    </content>
+                </ScrollPane>
+            </children>
+        </VBox>
+        <VBox fx:id="telaAppArmario" alignment="TOP_CENTER" layoutX="16.0" layoutY="28.0" prefHeight="245.0" prefWidth="190.0" visible="false">
+            <children>
+                <Label text="Armário" textFill="#8c2a2a">
+                    <font><Font name="Press Start 2P" size="12.0" /></font>
+                    <VBox.margin><Insets bottom="10.0" top="5.0" /></VBox.margin>
+                </Label>
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="220.0" prefWidth="190.0" style="-fx-background-color: transparent; -fx-background: transparent;" styleClass="scroll-saves">
+                    <content>
+                        <FlowPane fx:id="gradeAcessorios" alignment="CENTER" hgap="10.0" vgap="10.0">
+                        </FlowPane>
+                    </content>
+                </ScrollPane>
+            </children>
+        </VBox>
+
+        <Button id="fecharCelular" layoutX="84.0" layoutY="275.0" mnemonicParsing="false" onAction="#fecharCelular" prefHeight="30.0" prefWidth="60.0" styleClass="botao-retro" />
+    </children>
+</Pane>

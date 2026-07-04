@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" stylesheets="@../../../../resources/estilo.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="PBL.view.transicoes.TransicaoProvaView">
+    <children>
+          <ImageView id="imagemFundo" fx:id="imagemFundo" fitHeight="720.0" fitWidth="1280.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image url="@../../../../resources/background/FundoPreto.png" />
+              </image>
+          </ImageView>
+        <StackPane id="stackPrincipal" fx:id="semanaProva" alignment="CENTER_RIGHT" nodeOrientation="LEFT_TO_RIGHT" prefHeight="720.0" prefWidth="1280.0" styleClass="stack-sem-overflow">
+            <children>
+                <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="200.0" prefWidth="637.0" StackPane.alignment="CENTER">
+                    <children>
+                        <ImageView fitHeight="150.0" fitWidth="500.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../../../../resources/outros/CompLifeTitulo.png" />
+                            </image>
+                        </ImageView>
+                        <Label alignment="CENTER" lineSpacing="4.0" text="INCIANDO A SEMANA DE PROVAS" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                            <font>
+                                <Font name="Press Start 2P" size="23.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </VBox>
+            </children>
+        </StackPane>
+      <VBox fx:id="prova" alignment="CENTER" layoutX="170.0" layoutY="260.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="200.0" prefWidth="940.0" spacing="15.0">
+         <children>
+            <Label fx:id="tipoMinigame" alignment="CENTER" lineSpacing="4.0" text="Prova de: tipo de minigame" textAlignment="CENTER" textFill="#ffdb00" wrapText="true">
+               <font>
+                  <Font name="Press Start 2P" size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="nomeMateria" alignment="CENTER" lineSpacing="4.0" text="NOME DA MATÉRIA" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+               <font>
+                  <Font name="Press Start 2P" size="37.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <Pane fx:id="boletim" prefHeight="720.0" prefWidth="1280.0">
+         <children>
+            <StackPane prefHeight="720.0" prefWidth="1280.0">
+               <children>
+                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="602.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="411.0" />
+                  <VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="513.0" prefWidth="318.0">
+                     <children>
+                        <Label text="BOLETIM" wrapText="true">
+                           <font>
+                              <Font name="Press Start 2P" size="33.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="nomeJogador" text="Discente: x" wrapText="true">
+                           <font>
+                              <Font name="Press Start 2P" size="13.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="20.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label fx:id="semestre" text="x° semestre" wrapText="true">
+                           <font>
+                              <Font name="Press Start 2P" size="13.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="50.0" />
+                           </VBox.margin>
+                        </Label>
+                         <GridPane fx:id="notas">
+                             <columnConstraints>
+                                 <ColumnConstraints halignment="LEFT" hgrow="SOMETIMES" minWidth="10.0" prefWidth="170.0" />
+                                 <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" minWidth="10.0" prefWidth="80.0" />
+                             </columnConstraints>
+                             <children>
+                                 <Label text="Matéria" textFill="GRAY" wrapText="true">
+                                     <font><Font name="Press Start 2P" size="14.0" /></font>
+                                 </Label>
+                                 <Label text="Nota" textFill="GRAY" wrapText="true" GridPane.columnIndex="1">
+                                     <font><Font name="Press Start 2P" size="14.0" /></font>
+                                 </Label>
+                             </children>
+                           <rowConstraints>
+                              <RowConstraints />
+                           </rowConstraints>
+                         </GridPane>
+                     </children>
+                  </VBox>
+               </children>
+            </StackPane>
+            <Button fx:id="avancar" layoutX="581.0" layoutY="607.0" mnemonicParsing="false" onAction="#avancarMatricula" prefHeight="20.0" prefWidth="120.0" style="-fx-background-color: black;" styleClass="botao-matricula" text="Avançar" textFill="WHITE">
+               <font>
+                  <Font name="Press Start 2P" size="11.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+    </children>
+</AnchorPane>
