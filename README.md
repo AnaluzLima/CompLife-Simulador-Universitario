@@ -6,7 +6,7 @@ O objetivo do jogo é simular a jornada de um estudante de Engenharia de Computa
 
 ---
 
-## 📋 Requisitos
+## Requisitos
 
 O escopo do projeto foi modelado sob os princípios da Programação Orientada a Objetos (POO), sem a utilização de engines de jogos, contemplando os seguintes pontos sintetizados:
 
@@ -19,7 +19,7 @@ O escopo do projeto foi modelado sob os princípios da Programação Orientada a
 
 ---
 
-## 🏗️ Padrões de Projeto
+## Padrões de Projeto
 
 Para garantir o desacoplamento de código exigido pela arquitetura **MVC (Model-View-Controller)** e a estabilidade do motor do jogo, foram aplicados os seguintes padrões:
 
@@ -30,7 +30,7 @@ Para garantir o desacoplamento de código exigido pela arquitetura **MVC (Model-
 
 ---
 
-## 🛠️ Ferramentas Utilizadas
+## Ferramentas Utilizadas
 
 * **IDE:** IntelliJ IDEA
 * **Interface Gráfica (UI):** OpenJFX (JavaFX) & Scene Builder
@@ -39,7 +39,7 @@ Para garantir o desacoplamento de código exigido pela arquitetura **MVC (Model-
 
 ---
 
-## 🚀 Como Clonar e Executar o Jogo
+## Como Clonar e Executar o Jogo
 
 ### Pré-requisitos
 * **Java Development Kit (JDK) na versão 21** (`javac 21.0.11`).
